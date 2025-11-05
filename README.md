@@ -52,7 +52,7 @@ An advanced web application for enhancing images of lunar Permanently Shadowed R
 1. Clone the repository:
    ```powershell
    git clone https://github.com/maitrisavaliya/lunar-crater-enhancer.git
-   cd lunar-crater-image-enhancement
+   cd lunar-crater-image-enhancer
    ```
 
 2. Install required packages using pip:
